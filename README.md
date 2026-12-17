@@ -2,7 +2,7 @@
 
 **Frontend & Web Developer** based in **Durban, South Africa**, affiliated with **TRYXI OFFICIAL STUDIOS (Pty) Ltd** (Digital Creative & Web Production).
 
-I design and build clean, responsive, user-focused web applications and business websites—combining modern frontend engineering with disciplined **AI-assisted development workflows** (GitHub Copilot, Claude, Cursor) to ship reliable code quickly.
+I design and build clean, responsive, user-focused web applications and business websites—and also have hands-on roots in **VB.NET WinForms**, **PHP**, and **vanilla JS** engineering from my NC(V) Level 4 IT & Computer Science studies.
 
 - 🔭 **Focus:** Responsive frontend interfaces, UI engineering, landing pages, web apps & WordPress production
 - 🎓 **Education:** NC(V) Level 4 in Information Technology & Computer Science — *Coastal KZN TVET College* (final DHET results pending)
@@ -25,12 +25,12 @@ I design and build clean, responsive, user-focused web applications and business
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-**Backend, Data & Workflow**
+**Backend, Desktop & Tools**
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 ---
 
@@ -42,14 +42,18 @@ I design and build clean, responsive, user-focused web applications and business
 | **Strangers Coffee** | Café website featuring homepage, digital menu, gallery, and ordering/reservation UI concepts | [strangers-coffee.issabarber.workers.dev](https://strangers-coffee.issabarber.workers.dev/) |
 | **MMC Projects** | Construction & civil services website with project showcases, galleries, and enquiry UI | [mmc-projects-website.issabarber.workers.dev](https://mmc-projects-website.issabarber.workers.dev/) |
 
-*Additional builds:* **HWK Renovations & Building Construction** (website rebuild) · **CTN Tech Solutions** (IT services & web dev concept)
-
 ---
 
-## 📌 Featured Repositories
+## 📌 Public Repositories
 
-- **[ekasi-grillz-web](https://github.com/Lmntrix76/ekasi-grillz-web)** — Modern restaurant web app built with **React 19, TypeScript, Tailwind CSS v4, Vite, TanStack Router & Radix UI**.
+### Web & Frontend
+- **[ekasi-grillz-web](https://github.com/Lmntrix76/ekasi-grillz-web)** — Restaurant web app built with **React 19, TypeScript, Tailwind CSS v4, Vite, TanStack Router & Radix UI**.
+- **[streambar-web](https://github.com/Lmntrix76/streambar-web)** — Multi-page live streaming web prototype using **vanilla HTML/CSS, ES Modules & Firebase Authentication**.
 - **[solar-energy-dashboard](https://github.com/Lmntrix76/solar-energy-dashboard)** — Interactive solar energy monitoring dashboard with dark mode, charts, and weather card.
 - **[ctn-tech-solutions](https://github.com/Lmntrix76/ctn-tech-solutions)** — Responsive IT services & web development website concept (HTML/CSS/JS/PHP).
-- **[ialch-library-website](https://github.com/Lmntrix76/ialch-library-website)** — Responsive medical library & resource platform designed for healthcare professionals at Inkosi Albert Luthuli Central Hospital.
-- **[php-skills-test-submission](https://github.com/Lmntrix76/php-skills-test-submission)** — PHP product inventory management app featuring Ajax forms, JSON storage, live totals, and inline editing.
+- **[ialch-library-website](https://github.com/Lmntrix76/ialch-library-website)** — Responsive medical library platform designed for healthcare staff at Inkosi Albert Luthuli Central Hospital.
+- **[php-skills-test-submission](https://github.com/Lmntrix76/php-skills-test-submission)** — PHP product inventory assessment featuring Ajax forms, JSON storage, live totals, and inline editing.
+
+### Desktop & NC(V) Level 4 Programming (VB.NET WinForms)
+- **[durban-green-harvest-vbnet](https://github.com/Lmntrix76/durban-green-harvest-vbnet)** — Multi-form agricultural management system (Farmers, Crops, Distribution) backed by Microsoft Access.
+- **[stayhealthy-ubuntu-vbnet](https://github.com/Lmntrix76/stayhealthy-ubuntu-vbnet)** — Two Visual Studio WinForms desktop apps built for NC(V) Level 4 Computer Programming.
