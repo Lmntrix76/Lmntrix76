@@ -48,5 +48,8 @@ I design and build clean, responsive, user-focused web applications and business
 
 ## 📌 Featured Repositories
 
+- **[ekasi-grillz-web](https://github.com/Lmntrix76/ekasi-grillz-web)** — Modern restaurant web app built with **React 19, TypeScript, Tailwind CSS v4, Vite, TanStack Router & Radix UI**.
+- **[solar-energy-dashboard](https://github.com/Lmntrix76/solar-energy-dashboard)** — Interactive solar energy monitoring dashboard with dark mode, charts, and weather card.
+- **[ctn-tech-solutions](https://github.com/Lmntrix76/ctn-tech-solutions)** — Responsive IT services & web development website concept (HTML/CSS/JS/PHP).
 - **[ialch-library-website](https://github.com/Lmntrix76/ialch-library-website)** — Responsive medical library & resource platform designed for healthcare professionals at Inkosi Albert Luthuli Central Hospital.
 - **[php-skills-test-submission](https://github.com/Lmntrix76/php-skills-test-submission)** — PHP product inventory management app featuring Ajax forms, JSON storage, live totals, and inline editing.
